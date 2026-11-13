@@ -16,6 +16,7 @@ Hi there. I'm Nithil and I'm currently a Digital Forensics Engineer Intern at Ma
   - R
   - Bash
   - HTML / CSS
+  - MATLAB
 
 - **Frameworks & Libraries**:
   - Next.js
