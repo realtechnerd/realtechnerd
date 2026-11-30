@@ -2,7 +2,7 @@
 
 ---
 
-Hi there. I'm Nithil and I'm currently a Digital Forensics Engineer Intern at ManTech. I'm interested in Robotics, AI Agents, Cybersecurity, and Software Engineering.
+Hi there. I'm Nithil. I'm interested in Robotics, AI Agents, Cybersecurity, and Software Engineering.
 
 ---
 
