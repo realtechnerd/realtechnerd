@@ -45,6 +45,6 @@
 ### 📫 Contact Me
 <p align="left">
   <a href="https://www.linkedin.com/in/nithil-krishnaraj"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>
-  <a href="https://nithil.net"><img src="./nk-logo.svg" height="48" alt="Website" /></a>
+  <a href="https://nithil.net"><img src="./nk-logo-lighter.svg" height="48" alt="Website" /></a>
   <a href="mailto:me@nithil.net"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email" /></a>
 </p>
