@@ -49,7 +49,7 @@
     <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
   </a>
   <a href="https://nithil.net" target="_blank">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Website" />
+    <img src="./nk-logo.svg" height="40" alt="Website" />
   </a>
   <a href="mailto:me@nithil.net">
     <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
