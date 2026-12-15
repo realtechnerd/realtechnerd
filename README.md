@@ -2,7 +2,7 @@
 <h3 align="center">Robotics @ Purdue · Security · AI</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&center=true&vCenter=true&width=600&lines=Robotics+Student+%40+Purdue+University;Incoming+Security+Assurance+Intern+%40+Microsoft;Reverse+Engineering+%7C+Malware+Analysis+%7C+Firmware" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&center=true&vCenter=true&width=600&lines=Robotics+Student+%40+Purdue+University;Incoming+Security+Assurance+Intern+%40+Microsoft;Reverse+Engineering+%7C+Malware+Analysis+%7C+Firmware" alt="Typing SVG" />
 </p>
 
 ---
@@ -45,13 +45,7 @@
 
 ### 📫 Contact Me
 <p align="left">
-  <a href="https://www.linkedin.com/in/nithil-krishnaraj/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
-  </a>
-  <a href="https://nithil.net" target="_blank">
-    <img src="./nk-logo.svg" height="40" alt="Website" />
-  </a>
-  <a href="mailto:me@nithil.net">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/nithil-krishnaraj"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>
+  <a href="https://nithil.net"><img src="./nk-logo.svg" height="40" alt="Website" /></a>
+  <a href="mailto:me@nithil.net"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>
 </p>
